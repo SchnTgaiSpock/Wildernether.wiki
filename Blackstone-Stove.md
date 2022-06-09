@@ -1,5 +1,9 @@
 The Blackstone Stove is the main crafting block for Wildernether.
 
+## Usage
+
+The middle six slots in the stove menu correspond the the top six slots in the guide recipe. The leftmost slot is for containers for the recipes that need them. When using the correct mode and recipe, clicking on the "Click to cook!" button in the stove's menu will put the cooked item in the output slot.
+
 ## Modes
 
 The four modes of the Blackstone Stove are: Oven, Frying, Pot, and Brewing.
