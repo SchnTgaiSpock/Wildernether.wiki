@@ -1,4 +1,4 @@
-# Wiki Overview
+# Overview
 
 - [Home](https://github.com/SchnTgaiSpock/Wildernether/wiki/Wildernether-Wiki)  
 - [Getting Started](https://github.com/SchnTgaiSpock/Wildernether/wiki/Getting-Started)
