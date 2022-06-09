@@ -1,0 +1,1 @@
+The best biomes to begin using Wildernether are the [Warped Forest](https://minecraft.fandom.com/wiki/Warped_Forest) and [Crimson Forest](https://minecraft.fandom.com/wiki/Crimson_Forest), as most Nether plants only grow there. Once you've made a base, search for blackstone to craft a Blackstone Scythe and a Blackstone Stove.
