@@ -14,4 +14,4 @@ The variety of flora that Wildernether introduces are only obtainable via Scythe
 
 ## Cuisine
 
-Wildernether adds many new foods that can be made in the Nether. Some can be crafted in an Enhanced Crafting Table, but you will mainly be using the Blackstone Stove to cook
+Wildernether adds many new foods that can be made in the Nether. Some can be crafted in an Enhanced Crafting Table, but you will mainly be using the Blackstone Stove to cook.

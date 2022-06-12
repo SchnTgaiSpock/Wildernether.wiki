@@ -7,3 +7,4 @@
 
 - [Scythes](https://github.com/SchnTgaiSpock/Wildernether/wiki/Scythes)
 - [Blackstone Stove](https://github.com/SchnTgaiSpock/Wildernether/wiki/Blackstone-Stove)
+- [Nether Composter](https://github.com/SchnTgaiSpock/Wildernether/wiki/Nether-Composter)
