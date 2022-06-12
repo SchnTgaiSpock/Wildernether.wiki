@@ -1,6 +1,6 @@
 # Overview
 
-- [Home](https://github.com/SchnTgaiSpock/Wildernether/wiki/Wildernether-Wiki)  
+- [Home](https://github.com/SchnTgaiSpock/Wildernether/wiki)  
 - [Getting Started](https://github.com/SchnTgaiSpock/Wildernether/wiki/Getting-Started)
 
 # Tools
